@@ -17,11 +17,7 @@ if not logger.hasHandlers():
 
 def pr_sync() -> Dict[str, Any]:
     """
-    Main Lambda handler entry point for GitHub PR synchronization.
-
-    Args:
-        event: AWS Lambda event data
-        context: AWS Lambda context object
+    Main entry point for GitHub PR synchronization.
 
     Returns:
         Dict containing execution results and status
